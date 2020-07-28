@@ -1,19 +1,26 @@
 # Welcome to the Project UAS-TWL wiki!
 ## Membuat Login buku alamat Menggunakan FRONT END Angular dan BACK END REST API CodeIgniter
 
-1. Pertama membut folder untuk file login dan buku-alamatnya nanti. dengan mengitikan perintah `ng new admin-apl` Saat melakukan instalasi pastikan perangkat terhubung ke internet. Kemudian pilih Yes > CSS. 
+1. Pertama membut folder untuk file login dan buku-alamatnya nanti. dengan mengitikan perintah `ng new admin-apl` Saat melakukan instalasi pastikan perangkat terhubung ke internet. Kemudian pilih Yes > CSS. <br><br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/01.PNG)
 
-2. Kemudian masuk pada folder admin-apl dengan perintah “cd admin-apl” untuk membuat folder tambahan. Kemudian ketikkan perintah ng s - -open.
+2. Kemudian masuk pada folder admin-apl dengan perintah “cd admin-apl” untuk membuat folder tambahan. Kemudian ketikkan perintah ng s - -open. <br><br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/02.PNG)
 
-3. buat folder login, buku-alamat, detail-alamat, dialog-konfirmasi, material, tambah-alamat dalam NPM dengan perintah “ng g c (namafolder)” seperti gambar di bawah ini.
+3. buat folder login, buku-alamat, detail-alamat, dialog-konfirmasi, material, tambah-alamat dalam NPM dengan perintah “ng g c (namafolder)” seperti gambar di bawah ini. <br><br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/03.PNG)
 
-4. pilih template angular yang diinginkan.
+4. pilih template angular yang diinginkan. <br> <br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/04.PNG)
 
-5. Sehingga isi folder didalam admin-apl akan menjadi seperti di bawah ini.
+5. Sehingga isi folder didalam admin-apl akan menjadi seperti di bawah ini. <br> <br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/05.PNG)
 
-6. Jalankan XAMPP terlebih dahulu untuk menjalankannya di browser.
+6. Jalankan XAMPP terlebih dahulu untuk menjalankannya di browser. <br> <br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/06.PNG)
 
-7. ketikkan perintah “ ng serve “ pada folder admin-apl untuk mengaktifkan halaman angular pada browser.
+7. ketikkan perintah “ ng serve “ pada folder admin-apl untuk mengaktifkan halaman angular pada browser. <br> <br>
+![](https://github.com/latifah016/UAS-TWL/blob/master/07.PNG)
 
 8. Buka file material.ts dengan sublimetext kemudian isi dengan kode script seperti gambar di bawah ini.
 
