@@ -79,4 +79,4 @@
 35. Tampilan ketika data berhasil di hapus dari buku alamat.
 
 
-### 36. Selesai, Mohon maaf apabila ada kekurangan.... kerena waktu yang kurang...   
+### 36. Selesai, Mohon maaf apabila ada kekurangan.... karena keterbatsan waktu dan ketidak pahamanan saya serta laptop yang tidak memadai. 
