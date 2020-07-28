@@ -39,10 +39,37 @@
 
 19. Buka file buku-alamat.component.html dan ketikkan kode seperti gambar di bawah ini untuk membuat tampilan pada halaman buku alamat.
 
-20. 
-21. 
-22. 
-23. 
-24. 
-25. 
-1. 1. 1. 1. 1. 1. 1. 
+20. Kemudian buka file buku-alamat.component.ts dan tambahkan pula kode seperti gambar di bawah ini.
+
+21. Buat kode seperti gambar di bawah pada file detail-alamat.component.html untuk tampilan detail pada halaman buku alamat.
+
+22. Masukan lagi kode seperti dibawah pada file detail-alamat.component.ts.
+
+23. Membuat alert atau peringatan saat ingin menghapus data pada file dialog-konfirmasi.component.html seperti gambar di bawah ini.
+
+24. Ketikan kode seperti di bawah pada file dialog-konfirmasi.component.ts.
+
+25. Lengkapi kode seperti di berikut untuk menambah data user pada buku alamat kita buka file tambah-alamat.component.html
+
+26. Tambahkan kode untuk file tambah-alamat.component.ts seperti berikut:
+
+27. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 , sebagai backend CI3 pada aplikasi buku alamat dan login. Lalu ekstraksi file aplikasi. Ubah nama folder menjadi rest-api. kemudian semua data-data dan restapi dijadikansatu folder dan tambahkan folder database.
+
+28. Buka CMD pastika patch file pada project yang di buat, ketikan  perintah `ng g service api` untuk mebuat rest api, kemudia ubahlah file api.service.ts seperti berikut:
+
+29. Buat database baru pada localhost/phpmyadmin di browser seperti gambar di bawah ini . Jangan lupa masukkan file pada folder database yang kita buat sebelumnya sebagai arsip pada github saat dipush.
+
+30. Tampilan untuk menambah data user.
+
+31. Tampilan setelah data disimpan akan muncul pada halaman buku alamat.
+
+32. Tampilan pada menu detail.
+
+33. Tampilan untuk mengedit data pada buku alamat.
+
+34. Tampilaan Alert saat hendak menghapus data.
+
+35. Tampilan ketika data berhasil di hapus dari buku alamat.
+
+
+### 36. Selesai, Mohon maaf apabila ada kekurangan.... kerena waktu yang kurang...   
